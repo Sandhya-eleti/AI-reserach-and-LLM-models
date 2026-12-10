@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team 7 | LLM Research Project</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-slate-100">
+
+  <!-- Navigation -->
+  <nav class="bg-slate-900 border-b border-slate-800 p-5">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-xl font-bold text-cyan-400">TEAM 7 | AI RESEARCH</h1>
+      <span class="text-sm text-slate-400">LLM Deployment & Testing</span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="text-center py-24 px-5 bg-gradient-to-b from-slate-900 to-slate-950">
+    <p class="text-cyan-400 font-semibold mb-4">ARTIFICIAL INTELLIGENCE PROJECT</p>
+    <h2 class="text-4xl md:text-5xl font-bold mb-6">
+      Large Language Model
+      <span class="text-cyan-400">Deployment & Testing</span>
+    </h2>
+    <p class="text-slate-400 max-w-2xl mx-auto leading-7">
+      A comparative study of Qwen3 8B and TinyLlama 1.1B,
+      focusing on local deployment, testing, performance and
+      resource requirements.
+    </p>
+    <a href="#models"
+       class="inline-block mt-8 bg-cyan-500 text-slate-950 px-7 py-3 rounded-lg font-semibold hover:bg-cyan-400">
+       Explore Project
+    </a>
+  </section>
+
+  <!-- Introduction -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold mb-6">01. Project Introduction</h2>
+    <p class="text-slate-400 leading-8">
+      Large Language Models (LLMs) are an important part of modern
+      artificial intelligence. They can understand questions,
+      generate text, summarise information and assist with coding.
+      This project explores two different language models,
+      Qwen3 8B and TinyLlama 1.1B, to understand their capabilities
+      and differences through deployment and testing.
+    </p>
+  </section>
+
+  <!-- Objectives -->
+  <section class="bg-slate-900 py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-8">02. Project Objectives</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-800 p-6 rounded-xl">
+          <h3 class="text-cyan-400 font-bold mb-3">Deployment</h3>
+          <p class="text-slate-400">Explore local deployment of two different LLMs.</p>
+        </div>
+        <div class="bg-slate-800 p-6 rounded-xl">
+          <h3 class="text-cyan-400 font-bold mb-3">Testing</h3>
+          <p class="text-slate-400">Evaluate responses using common questions and tasks.</p>
+        </div>
+        <div class="bg-slate-800 p-6 rounded-xl">
+          <h3 class="text-cyan-400 font-bold mb-3">Comparison</h3>
+          <p class="text-slate-400">Compare model capabilities and resource requirements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Models -->
+  <section id="models" class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold mb-8">03. Selected AI Models</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div class="bg-slate-900 border border-slate-700 p-8 rounded-xl">
+        <div class="text-4xl mb-4">🤖</div>
+        <h3 class="text-2xl font-bold text-cyan-400 mb-3">Qwen3 8B</h3>
+        <p class="text-slate-400 leading-7">
+          Qwen3 8B is a large language model designed for
+          understanding instructions, reasoning, text generation
+          and coding-related tasks. It is included to examine
+          the capabilities of a larger model.
+        </p>
+        <p class="mt-5 text-sm text-slate-500">Model size: Approximately 8 billion parameters</p>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-700 p-8 rounded-xl">
+        <div class="text-4xl mb-4">💡</div>
+        <h3 class="text-2xl font-bold text-cyan-400 mb-3">TinyLlama 1.1B</h3>
+        <p class="text-slate-400 leading-7">
+          TinyLlama 1.1B is a compact language model developed
+          for efficient use of computing resources. It is included
+          to investigate how a smaller model performs on basic
+          language tasks.
+        </p>
+        <p class="mt-5 text-sm text-slate-500">Model size: Approximately 1.1 billion parameters</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Deployment -->
+  <section class="bg-slate-900 py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6">04. Deployment Methodology</h2>
+      <p class="text-slate-400 leading-8 mb-6">
+        The project uses Ollama as the local model-running platform.
+        It allows language models to be downloaded and run on a
+        compatible computer without depending on a cloud-based API.
+      </p>
+
+      <div class="bg-slate-950 p-6 rounded-xl border border-slate-700">
+        <p class="text-cyan-400 font-semibold mb-3">Example deployment commands</p>
+        <pre class="text-green-400 overflow-x-auto"><code>ollama pull qwen3:8b
+ollama run qwen3:8b
+
+ollama pull tinyllama
+ollama run tinyllama</code></pre>
+      </div>
+      <p class="text-slate-500 text-sm mt-4">
+        These are example commands for deploying the selected models.
+      </p>
+    </div>
+  </section>
+
+  <!-- Testing -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold mb-8">05. Testing Methodology</h2>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="bg-slate-900 p-6 rounded-xl">
+        <h3 class="text-cyan-400 font-bold mb-2">General Questions</h3>
+        <p class="text-slate-400">Checking how the models understand and answer everyday questions.</p>
+      </div>
+      <div class="bg-slate-900 p-6 rounded-xl">
+        <h3 class="text-cyan-400 font-bold mb-2">Mathematical Questions</h3>
+        <p class="text-slate-400">Evaluating basic calculations and logical problem solving.</p>
+      </div>
+      <div class="bg-slate-900 p-6 rounded-xl">
+        <h3 class="text-cyan-400 font-bold mb-2">Coding Tasks</h3>
+        <p class="text-slate-400">Examining the models' ability to generate simple programming code.</p>
+      </div>
+      <div class="bg-slate-900 p-6 rounded-xl">
+        <h3 class="text-cyan-400 font-bold mb-2">Text Summarisation</h3>
+        <p class="text-slate-400">Testing how effectively each model can summarise information.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison -->
+  <section class="bg-slate-900 py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-8">06. Model Comparison</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-800 text-cyan-400">
+              <th class="p-4">Feature</th>
+              <th class="p-4">Qwen3 8B</th>
+              <th class="p-4">TinyLlama 1.1B</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-300">
+            <tr class="border-b border-slate-700">
+              <td class="p-4">Parameters</td>
+              <td class="p-4">8 Billion</td>
+              <td class="p-4">1.1 Billion</td>
+            </tr>
+            <tr class="border-b border-slate-700">
+              <td class="p-4">Model Size</td>
+              <td class="p-4">Larger</td>
+              <td class="p-4">Smaller</td>
+            </tr>
+            <tr class="border-b border-slate-700">
+              <td class="p-4">Resource Needs</td>
+              <td class="p-4">Higher</td>
+              <td class="p-4">Lower</td>
+            </tr>
+            <tr class="border-b border-slate-700">
+              <td class="p-4">Testing Focus</td>
+              <td class="p-4">Reasoning and complex tasks</td>
+              <td class="p-4">Basic language tasks</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-slate-500 text-sm mt-4">
+        This table describes expected differences based on model size,
+        not measured test results.
+      </p>
+    </div>
+  </section>
+
+  <!-- Limitations -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold mb-6">07. Limitations</h2>
+    <ul class="list-disc pl-6 text-slate-400 space-y-3">
+      <li>Performance depends on the available computer hardware.</li>
+      <li>Model responses may sometimes contain incorrect information.</li>
+      <li>Different model sizes can affect response speed and memory usage.</li>
+      <li>Testing results require consistent prompts and evaluation criteria.</li>
+    </ul>
+  </section>
+
+  <!-- Conclusion -->
+  <section class="bg-slate-900 py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6">08. Conclusion</h2>
+      <p class="text-slate-400 leading-8">
+        This project provides an opportunity to explore and understand
+        the deployment of Large Language Models. By studying Qwen3 8B
+        and TinyLlama 1.1B, the project highlights the differences
+        between larger and smaller AI models, their potential uses
+        and their computing requirements. The comparison helps
+        demonstrate the importance of selecting an appropriate
+        language model for different applications.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-8 border-t border-slate-800">
+    <h3 class="font-bold text-cyan-400 mb-2">TEAM 7</h3>
+    <p class="text-slate-500 text-sm">
+      AI Research Project | LLM Deployment and Testing
+    </p>
+    <p class="text-slate-600 text-xs mt-3">
+      Academic Project – 2026
+    </p>
+  </footer>
+
+</body>
+</html>
